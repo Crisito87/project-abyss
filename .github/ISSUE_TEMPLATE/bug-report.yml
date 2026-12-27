@@ -1,0 +1,25 @@
+name: Bug report / Reportar problema
+description: Report a reproducible issue with either localization
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition / Edição
+      options:
+        - English 1.0
+        - Português Brasileiro 1.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Emulator and version or hardware / Emulador e versão ou hardware
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and expected result / Passos e resultado esperado
+      description: Include the location in the game and what happened. Please omit images of discs, BIOS files, saves and personal information.
+    validations:
+      required: true
