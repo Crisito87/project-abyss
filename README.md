@@ -5,12 +5,14 @@
 
 Explore ARTDINK’s underwater world at your own pace. Observe marine and freshwater animals, add discoveries to the log book, mark places with beacons and follow the channels between areas. [ARTDINK’s original game page](https://www.artdink.co.jp/japanese/title/aq2/spe01.html)
 
-[**Download English 1.0**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) · [Installation](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md) · [Report a bug](https://github.com/Crisito87/project-abyss/issues/new/choose)
+[**English BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) · [Installation](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md) · [Report a bug](https://github.com/Crisito87/project-abyss/issues/new/choose)
 
 | Edition / Edição | Download | Installation / Instalação |
 |---|---|---|
-| English 1.0 | [English ZIP](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) | [English guide](INSTALL.md) |
-| Português Brasileiro 1.0 | [ZIP em português](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) | [Guia em português](INSTALL.pt-BR.md) |
+| English 1.0 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.xdelta) | [English guide](INSTALL.md) |
+| Português Brasileiro 1.0 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.xdelta) | [Guia em português](INSTALL.pt-BR.md) |
+
+Choose **one** format per language. Both formats produce the same complete image, byte for byte. [SHA-256 · English](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0_SHA256SUMS.txt)
 
 Both editions are installed independently on the original Japanese disc.
 
@@ -40,7 +42,7 @@ English 1.0, native 320 × 240 resolution.
 
 ## Installation and SHA-256
 
-Use the complete two-track Japanese BIN, **SLPS-02141, NTSC-J**, 229,983,264 bytes. Open the corresponding CUE after patching. The guide provides the track checksums and exact BPS inputs. [Installation guide](INSTALL.md)
+Use the complete two-track Japanese BIN, **SLPS-02141, NTSC-J**, 229,983,264 bytes. Open the corresponding CUE after patching. The guide provides the track checksums and exact inputs for both formats. [Installation guide](INSTALL.md)
 
 | File | SHA-256 |
 |---|---|

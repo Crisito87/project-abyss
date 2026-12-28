@@ -2,16 +2,41 @@
 
 Use your own copy of the Japanese *Aquanaut no Kyuujitsu 2* disc (PlayStation, NTSC-J, SLPS-02141, 1999 retail release). The ARTDINK Best Choice reprint (SLPS-02919) qualifies only if the complete BIN matches the SHA-256 below. A matching data track alone is insufficient.
 
-1. Extract the release ZIP. Keep your Japanese dump and back up your memory card.
-2. Prepare a single **229,983,264-byte** raw BIN containing both tracks, as described below.
-3. Open Floating IPS. Choose **Apply Patch**, select `Project-Abyss-English-v1.0.bps`, choose the verified Japanese BIN and save the output as `Aquanauts-Holiday-2-1.0.bin` in a separate folder. From the command line the equivalent is `flips --apply "Project-Abyss-English-v1.0.bps" "japanese.bin" "Aquanauts-Holiday-2-1.0.bin"`.
-4. Check the output BIN’s SHA-256. Save the CUE below as `Aquanauts-Holiday-2-1.0.cue` beside the output BIN and open the CUE in your emulator. Use emulator save states created with this edition. Use a copy of your memory card when moving saves.
+## Quick installation
 
-[Floating IPS](https://github.com/Sir-Walrus/Flips)
+[**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.xdelta) · [SHA-256](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0_SHA256SUMS.txt)
+
+Choose **one** patch. Both produce the same complete image, byte for byte.
+
+1. Back up your saves. Locate the complete Japanese BIN with both tracks (229,983,264 bytes). Use a **copy** of that file for patching. Keep the original safe.
+2. Create an empty folder for the translation. Copy the CUE into it without renaming anything.
+3. Check the original file and download against the SHA-256 values below. For example, on Windows with 7-Zip installed, right-click the file and choose **7-Zip → CRC SHA → SHA-256**. Stop if a value differs and check the edition.
+
+### Option 1 · BPS with Floating IPS
+
+Download and extract the ZIP. Open [Floating IPS](https://github.com/Sir-Walrus/Flips/releases/latest) and choose **Apply Patch**. Select `Project-Abyss-English-v1.0.bps`, then the copy of the Japanese BIN. Save the result in the translation folder under the original BIN filename.
+
+### Option 2 · xdelta3 with Delta Patcher
+
+Download `Project-Abyss-English-v1.0.xdelta`. In [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases/latest), select the copy of the Japanese BIN under **Original file** and the `.xdelta` under **XDelta patch**. Enable **Backup original file** and keep **Checksum validation** on. Click **Apply patch**. Move the BIN with `PATCHED` in its name to the translation folder and rename it to the original BIN filename.
+
+### Final check
+
+Verify the translated BIN's SHA-256, then open the **CUE** in the translation folder. Keeping the original filenames lets you use the CUE without editing it.
+
+For separate tracks, prepare the combined BIN first. Use the single-file CUE below instead of a multi-file CUE. If your combined BIN has no CUE, use the sample at the end of this page and match the quoted filename.
+
+| File | SHA-256 |
+|---|---|
+| The complete Japanese BIN with both tracks (229,983,264 bytes) | `a713f36b00a8fc4bea9aa7113a13d96e9bfef33ca041283bf5d8401c3a84984b` |
+| ZIP | `057dc8092887b84869931374858b36f868013ed821c648f6cf850dc89f7ec594` |
+| BPS | `cfdf13d5ea2159b83624e6b0270d58482c62f2106380479cdc2a26b8e8e4af5a` |
+| xdelta3 | `33f1cc18ab2e37bb293efc11f7428efa05a4b569f2d4e6cf29ac07cfbc2351b8` |
+| Translated BIN | `c2149f779e9d5b4127c440770b942f95cdc2d9b25da542f5247f5cc677c86387` |
 
 ## Prepare the BIN
 
-BPS takes the complete, unmodified BIN. Use it directly if it already matches the required size and SHA-256. A CHD, CUE, 2,048-byte-per-sector ISO or data-track-only BIN is unsuitable as patch input.
+Both patches take the complete, unmodified BIN. Use it directly if it already matches the required size and SHA-256. A CHD, CUE, 2,048-byte-per-sector ISO or data-track-only BIN is unsuitable as patch input.
 
 - For a CHD made from your own disc, extract a single raw BIN with `chdman extractcd -i "japanese.chd" -o "japanese.cue" -ob "japanese.bin"`.
 - If your dump contains separate tracks and both match the table, concatenate their BINs in track order, 01 then 02. On Linux or macOS use `cat "Track 01.bin" "Track 02.bin" > "japanese.bin"`. In Windows Command Prompt use `copy /b "Track 01.bin"+"Track 02.bin" "japanese.bin"`. Substitute your actual filenames and verify the complete BIN before patching.
@@ -36,6 +61,8 @@ BPS takes the complete, unmodified BIN. Use it directly if it already matches th
 
 ## CUE for the localized image
 
+Example for a renamed BIN. Match the quoted name to your file.
+
 ```cue
 FILE "Aquanauts-Holiday-2-1.0.bin" BINARY
   TRACK 01 MODE2/2352
@@ -45,4 +72,4 @@ FILE "Aquanauts-Holiday-2-1.0.bin" BINARY
     INDEX 01 18:13:56
 ```
 
-Brazilian Portuguese has its own BPS patch and starts from the same Japanese BIN. Apply each patch to a separate original copy to install both editions.
+Brazilian Portuguese has its own patches and starts from the same Japanese BIN. Apply each patch to a separate original copy to install both editions.

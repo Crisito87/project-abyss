@@ -5,12 +5,14 @@
 
 Mergulhe no jogo de exploração submarina da ARTDINK. Observe a fauna, registre espécies no diário, marque pontos com balizas e descubra os canais que ligam as áreas. [Ficha original da ARTDINK](https://www.artdink.co.jp/japanese/title/aq2/spe01.html)
 
-[**Baixar Português Brasileiro 1.0**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) · [Instalação](INSTALL.pt-BR.md) · [Perguntas frequentes](FAQ.pt-BR.md) · [Limitações](KNOWN_ISSUES.pt-BR.md) · [Reportar problema](https://github.com/Crisito87/project-abyss/issues/new/choose)
+[**BPS em português (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) · [Instalação](INSTALL.pt-BR.md) · [Perguntas frequentes](FAQ.pt-BR.md) · [Limitações](KNOWN_ISSUES.pt-BR.md) · [Reportar problema](https://github.com/Crisito87/project-abyss/issues/new/choose)
 
 | Edition / Edição | Download | Installation / Instalação |
 |---|---|---|
-| English 1.0 | [English ZIP](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) | [English guide](INSTALL.md) |
-| Português Brasileiro 1.0 | [ZIP em português](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) | [Guia em português](INSTALL.pt-BR.md) |
+| English 1.0 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.xdelta) | [English guide](INSTALL.md) |
+| Português Brasileiro 1.0 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.xdelta) | [Guia em português](INSTALL.pt-BR.md) |
+
+Escolha **um** formato por idioma. Os dois formatos geram a mesma imagem completa, byte por byte. [SHA-256 · PT-BR](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0_SHA256SUMS.txt)
 
 Cada edição é instalada de forma independente sobre o disco japonês.
 
@@ -40,7 +42,7 @@ Português Brasileiro 1.0, resolução nativa de 320 × 240.
 
 ## Instalação e SHA-256
 
-Use o BIN japonês completo de duas faixas, **SLPS-02141, NTSC-J**, com 229.983.264 bytes. Abra o CUE da imagem resultante no emulador. O guia inclui os checksums de cada faixa e as instruções para aplicar o BPS. [Guia de instalação](INSTALL.pt-BR.md)
+Use o BIN japonês completo de duas faixas, **SLPS-02141, NTSC-J**, com 229.983.264 bytes. Abra o CUE da imagem resultante no emulador. O guia inclui os checksums de cada faixa e as instruções para aplicar os dois formatos. [Guia de instalação](INSTALL.pt-BR.md)
 
 | Arquivo | SHA-256 |
 |---|---|
