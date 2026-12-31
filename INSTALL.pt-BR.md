@@ -1,10 +1,12 @@
-# Instalação · Português Brasileiro 1.0
+# Instalação · Português Brasileiro 1.0.1
 
 Use uma cópia própria do disco japonês *Aquanaut no Kyuujitsu 2* (PlayStation, NTSC-J, SLPS-02141, lançamento de 1999). A edição ARTDINK Best Choice (SLPS-02919) só é compatível se o BIN completo coincidir com o SHA-256 abaixo. A equivalência da faixa de dados por si só é insuficiente.
 
+**Já joga a versão 1.0?** Recomece a instalação com o BIN japonês original. Guarde a pasta anterior e faça backup do cartão de memória. Você pode continuar a partida pelo cartão. Estados salvos pelo emulador devem ficar com a versão que os criou.
+
 ## Instalação rápida
 
-[**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.xdelta) · [SHA-256](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0_SHA256SUMS.txt)
+[**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/ptbr-v1.0.1/Project-Abyss-PTBR-v1.0.1.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/ptbr-v1.0.1/Project-Abyss-PTBR-v1.0.1.xdelta) · [SHA-256](https://github.com/Crisito87/project-abyss/releases/download/ptbr-v1.0.1/Project-Abyss-PTBR-v1.0.1_SHA256SUMS.txt)
 
 Escolha **um** patch. Os dois geram a mesma imagem completa, byte por byte.
 
@@ -14,11 +16,11 @@ Escolha **um** patch. Os dois geram a mesma imagem completa, byte por byte.
 
 ### Opção 1 · BPS com Floating IPS
 
-Baixe e extraia o ZIP. Abra o [Floating IPS](https://github.com/Sir-Walrus/Flips/releases/latest) e clique em **Apply Patch**. Escolha `Project-Abyss-PTBR-v1.0.bps` e depois a cópia do BIN japonês. Salve o resultado na pasta da tradução com o mesmo nome do BIN original.
+Extraia o arquivo .bps do ZIP. Abra o [Floating IPS](https://github.com/Sir-Walrus/Flips/releases/latest) e clique em **Apply Patch**. Escolha `Project-Abyss-PTBR-v1.0.1.bps` e depois a cópia do BIN japonês. Salve o resultado na pasta da tradução com o mesmo nome do BIN original.
 
 ### Opção 2 · xdelta3 com Delta Patcher
 
-Baixe `Project-Abyss-PTBR-v1.0.xdelta`. No [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases/latest), selecione a cópia do BIN japonês em **Original file** e o arquivo `.xdelta` em **XDelta patch**. Ative **Backup original file** e mantenha **Checksum validation** marcada. Clique em **Apply patch**. Mova o BIN com `PATCHED` no nome para a pasta da tradução e dê a ele o nome do BIN original.
+Use o arquivo `Project-Abyss-PTBR-v1.0.1.xdelta`. No [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases/latest), selecione a cópia do BIN japonês em **Original file** e o arquivo `.xdelta` em **XDelta patch**. Ative **Backup original file** e mantenha **Checksum validation** marcada. Clique em **Apply patch**. Mova o BIN com `PATCHED` no nome para a pasta da tradução e dê a ele o nome do BIN original.
 
 ### Conferência final
 
@@ -29,10 +31,10 @@ Se as faixas estiverem separadas, junte-as antes de aplicar o patch. Use o CUE d
 | Arquivo | SHA-256 |
 |---|---|
 | O BIN japonês completo com as duas faixas (229.983.264 bytes) | `a713f36b00a8fc4bea9aa7113a13d96e9bfef33ca041283bf5d8401c3a84984b` |
-| ZIP | `4c5c425585f8abec896916666d6d26784a9fcac1eeb1d7f8ffa32ddd6c354488` |
-| BPS | `64ae59853e5ec7413430074085bd064de797ac9bec270490dcd9630137150521` |
-| xdelta3 | `e5bcb95113679990f99fe653bc64678b23d1427a432de12d69bcdb0dea6b7e40` |
-| BIN traduzido | `9a9d0d7ab97f18baf004a81bdb3ef475d2ea03db37df9606c25bb4ba1d4fd597` |
+| ZIP | `bff818dc68c0c3b3c10e37ac3c136fda8aaf222c113c0104edd252898e932e1a` |
+| BPS | `fde5c1e2f43791b5bbd2e0b1e8127dd3fbc337060e0edd647e13414471eb2b8f` |
+| xdelta3 | `c3343e5dedd581d8aaa9489551868a8f94c1e4af97b0f149142e1a9d174d3af1` |
+| BIN traduzido | `54ec4539a29bdab5b1eee4a085fe27a056d4e78963e98c4fa0c20e48de0563a8` |
 
 ## Preparar o BIN
 
@@ -50,21 +52,12 @@ A entrada dos dois patches é o BIN completo e sem alterações. Use o BIN diret
 | Track 01 / Faixa 01 · MODE2/2352 | 192,584,112 | `6238ecc9` | `caf87b12ed8641f365e1ad18a9c04c40` | `3d077b5fd3b3a2fbcf42c9f2254081fcf2778a95` | `5f40d52151647d4b4591fed8bf022df75e99adf7a8f2b0cb7c857b59a020a018` |
 | Track 02 / Faixa 02 · CD audio | 37,399,152 | `bbdd6515` | `a4c4724af6c154aef24da4b2e152b3c4` | `f8e38e1ea1294d12e267e0a01f3553ff0fc17537` | `09d9237b71348e8bc480529bf9f798fa1a05361634f8df31ff5ef42a42f3405b` |
 
-## Hashes desta edição
-
-| Arquivo | SHA-256 |
-|---|---|
-| BPS Português Brasileiro 1.0 | `64ae59853e5ec7413430074085bd064de797ac9bec270490dcd9630137150521` |
-| BIN resultante Português Brasileiro 1.0 | `9a9d0d7ab97f18baf004a81bdb3ef475d2ea03db37df9606c25bb4ba1d4fd597` |
-
-[SHA-256 dos ZIPs publicados](https://github.com/Crisito87/project-abyss/releases/download/v1.0/SHA256SUMS)
-
 ## CUE da imagem localizada
 
 Exemplo para quem renomeou o BIN. Ajuste o nome entre aspas.
 
 ```cue
-FILE "Aquanauts-Holiday-2-1.0.bin" BINARY
+FILE "Project-Abyss-PTBR-v1.0.1.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
   TRACK 02 AUDIO

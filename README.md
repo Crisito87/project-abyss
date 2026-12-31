@@ -10,7 +10,7 @@ Explore ARTDINK’s underwater world at your own pace. Observe marine and freshw
 | Edition / Edição | Download | Installation / Instalação |
 |---|---|---|
 | English 1.0 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0.xdelta) | [English guide](INSTALL.md) |
-| Português Brasileiro 1.0 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-PTBR-v1.0.xdelta) | [Guia em português](INSTALL.pt-BR.md) |
+| Português Brasileiro 1.0.1 | [**BPS (ZIP)**](https://github.com/Crisito87/project-abyss/releases/download/ptbr-v1.0.1/Project-Abyss-PTBR-v1.0.1.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-abyss/releases/download/ptbr-v1.0.1/Project-Abyss-PTBR-v1.0.1.xdelta) | [Guia em português](INSTALL.pt-BR.md) |
 
 Choose **one** format per language. Both formats produce the same complete image, byte for byte. [SHA-256 · English](https://github.com/Crisito87/project-abyss/releases/download/v1.0/Project-Abyss-English-v1.0_SHA256SUMS.txt)
 
